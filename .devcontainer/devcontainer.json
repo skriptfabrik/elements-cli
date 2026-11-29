@@ -6,7 +6,7 @@
     "ghcr.io/devcontainers/features/docker-in-docker:4": {
       "moby": false,
       // renovate: datasource=github-tags depName=docker/cli
-      "version": "29.10.0"
+      "version": "29.10.1"
     },
     "ghcr.io/devcontainers-extra/features/mise:1": {
       // renovate: datasource=github-releases depName=jdx/mise
