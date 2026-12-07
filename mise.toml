@@ -2,7 +2,7 @@
 idiomatic_version_file_enable_tools = ["node"]
 
 [tools]
-gh = "2.106.0"
+gh = "2.106.1"
 
 [tasks.install]
 description = "Installs dependencies with npm"
