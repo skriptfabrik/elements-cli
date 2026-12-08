@@ -4,6 +4,10 @@
 # Docker files
 Dockerfile              @skriptfabrik/docker-maintainers
 
+# mise-en-place
+mise.lock               @skriptfabrik/mise-maintainers
+mise.toml               @skriptfabrik/mise-maintainers
+
 # NPM package files
 package.json            @skriptfabrik/npm-maintainers
 package-lock.json       @skriptfabrik/npm-maintainers
