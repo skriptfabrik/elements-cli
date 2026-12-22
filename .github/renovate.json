@@ -87,6 +87,15 @@
       "schedule": ["* 0-3 * * 1"]
     },
     {
+      "description": "Refresh the mise lockfile when devEngines.runtime bumps Node.js",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["node"],
+      "postUpgradeTasks": {
+        "commands": ["mise lock node"],
+        "fileFilters": ["mise.lock"]
+      }
+    },
+    {
       "description": "TypeScript type definitions are ignored",
       "matchManagers": ["npm"],
       "matchPackageNames": ["@types/*"],
